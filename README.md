@@ -7,10 +7,16 @@ repositório: https://github.com/bengo501/Backtracking---Projeto-e-Otimiza-o-de-
 
 ## como rodar
 ```bash
-python nrainhas.py              # testes automáticos
-python nrainhas.py 8            # uma solução para n=8
-python nrainhas.py 8 --todas    # todas as soluções para n=8
-python soma_subconjuntos.py
+python nrainhas.py              # pede n interativamente (>= 2)
+python nrainhas.py 7            # uma solução (tabuleiro com Q)
+python nrainhas.py 7 --todas    # todas as soluções com tabuleiro
+python nrainhas.py --demo       # exemplos automáticos
+
+python soma_subconjuntos.py                    # pede o conjunto
+python soma_subconjuntos.py -7 -3 -2 5 8     # primeira solução
+python soma_subconjuntos.py -7 -3 -2 5 8 --todas
+python soma_subconjuntos.py --demo
+
 python benchmark.py
 ```
 
